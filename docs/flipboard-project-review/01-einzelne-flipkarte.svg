@@ -5,8 +5,8 @@
     <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#000" flood-opacity=".35"/></filter>
   </defs>
   <rect width="960" height="600" fill="#eef2f5"/>
-  <text x="56" y="70" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#183044">FlipControlLib � Einzelnes Zeichen</text>
-  <text x="56" y="106" font-family="Segoe UI,Arial" font-size="16" fill="#536574">Schematische Ansicht nach FlipboardCTL.vb - kein Laufzeit-Screenshot</text>
+  <text x="56" y="70" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#183044">FlipControlLib · Einzelnes Zeichen</text>
+  <text x="56" y="106" font-family="Segoe UI,Arial" font-size="16" fill="#536574">Schematische Ansicht nach FlipboardCTL.vb – kein Laufzeit-Screenshot</text>
   <g filter="url(#shadow)">
     <rect x="360" y="135" width="240" height="390" rx="18" fill="url(#tile)" stroke="#050505" stroke-width="6"/>
     <text x="480" y="386" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-size="260" font-weight="700" fill="#00ffff">A</text>
@@ -22,4 +22,3 @@
   <defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#718695"/></marker></defs>
   <text x="56" y="565" font-family="Segoe UI,Arial" font-size="14" fill="#71818d">Im Quellcode wird die Karte als Bitmap gezeichnet; die Trennlinie und Griffe sind optische Elemente.</text>
 </svg>
-
