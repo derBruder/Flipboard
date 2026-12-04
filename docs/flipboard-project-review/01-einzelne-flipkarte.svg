@@ -1,0 +1,26 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#555"/><stop offset="1" stop-color="#292929"/></linearGradient>
+    <linearGradient id="shine" x2="1" y2="1"><stop stop-color="#8d8d8d"/><stop offset="1" stop-color="#383838"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#000" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="960" height="600" fill="#eef2f5"/>
+  <text x="56" y="70" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#183044">FlipControlLib � Einzelnes Zeichen</text>
+  <text x="56" y="106" font-family="Segoe UI,Arial" font-size="16" fill="#536574">Schematische Ansicht nach FlipboardCTL.vb - kein Laufzeit-Screenshot</text>
+  <g filter="url(#shadow)">
+    <rect x="360" y="135" width="240" height="390" rx="18" fill="url(#tile)" stroke="#050505" stroke-width="6"/>
+    <text x="480" y="386" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-size="260" font-weight="700" fill="#00ffff">A</text>
+    <path d="M360 330H600" stroke="#000" stroke-width="7"/>
+    <rect x="360" y="300" width="23" height="58" fill="url(#shine)" stroke="#000" stroke-width="4"/>
+    <rect x="577" y="300" width="23" height="58" fill="url(#shine)" stroke="#000" stroke-width="4"/>
+  </g>
+  <g font-family="Segoe UI,Arial" fill="#334957">
+    <text x="74" y="205" font-size="18" font-weight="700">Eingabe</text><text x="74" y="235" font-size="16">SollChar = "A"</text>
+    <path d="M205 230H310" stroke="#718695" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="650" y="205" font-size="18" font-weight="700">Darstellung</text><text x="650" y="235" font-size="16">dunkle Karte</text><text x="650" y="260" font-size="16">helles Zeichen</text><text x="650" y="285" font-size="16">Trennlinie + Seitengriffe</text>
+  </g>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#718695"/></marker></defs>
+  <text x="56" y="565" font-family="Segoe UI,Arial" font-size="14" fill="#71818d">Im Quellcode wird die Karte als Bitmap gezeichnet; die Trennlinie und Griffe sind optische Elemente.</text>
+</svg>
+
