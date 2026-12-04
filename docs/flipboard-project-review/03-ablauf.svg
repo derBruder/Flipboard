@@ -1,16 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500">
   <defs><marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#48728c"/></marker></defs>
   <rect width="1120" height="500" fill="#f7f9fa"/>
-  <text x="48" y="58" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#183044">So l�uft die Text�nderung laut aktuellem Code</text>
+  <text x="48" y="58" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#183044">So läuft die Textänderung laut aktuellem Code</text>
   <g font-family="Segoe UI,Arial" text-anchor="middle">
-    <g><rect x="42" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="152" y="195" font-size="18" font-weight="700" fill="#183044">1 � Formular</text><text x="152" y="231" font-size="15" fill="#334957">setzt Group.Text</text></g>
-    <g><rect x="328" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="438" y="195" font-size="18" font-weight="700" fill="#183044">2 � FlipboardGroup</text><text x="438" y="231" font-size="15" fill="#334957">pollt jede Sekunde</text></g>
-    <g><rect x="614" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="724" y="195" font-size="18" font-weight="700" fill="#183044">3 � Zeichenkarten</text><text x="724" y="231" font-size="15" fill="#334957">erhalten SollChar</text></g>
-    <g><rect x="900" y="150" width="178" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="989" y="195" font-size="18" font-weight="700" fill="#183044">4 � Timer</text><text x="989" y="231" font-size="15" fill="#334957">bl�ttert einzeln</text></g>
+    <g><rect x="42" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="152" y="195" font-size="18" font-weight="700" fill="#183044">1 · Formular</text><text x="152" y="231" font-size="15" fill="#334957">setzt Group.Text</text></g>
+    <g><rect x="328" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="438" y="195" font-size="18" font-weight="700" fill="#183044">2 · FlipboardGroup</text><text x="438" y="231" font-size="15" fill="#334957">pollt jede Sekunde</text></g>
+    <g><rect x="614" y="150" width="220" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="724" y="195" font-size="18" font-weight="700" fill="#183044">3 · Zeichenkarten</text><text x="724" y="231" font-size="15" fill="#334957">erhalten SollChar</text></g>
+    <g><rect x="900" y="150" width="178" height="130" rx="12" fill="#e2eef4" stroke="#6691a8" stroke-width="2"/><text x="989" y="195" font-size="18" font-weight="700" fill="#183044">4 · Timer</text><text x="989" y="231" font-size="15" fill="#334957">blättert einzeln</text></g>
   </g>
   <path d="M265 215H320M551 215H606M837 215H892" fill="none" stroke="#48728c" stroke-width="3" marker-end="url(#arrow)"/>
   <rect x="70" y="350" width="980" height="88" rx="9" fill="#fff1e8" stroke="#d7885d" stroke-width="2"/>
   <text x="94" y="385" font-family="Segoe UI,Arial" font-size="17" font-weight="700" fill="#7a3d20">Wichtiger Befund</text>
   <text x="94" y="414" font-family="Segoe UI,Arial" font-size="15" fill="#543c30">Der Gruppentimer ruft ControlMissing() jede Sekunde erneut auf, weil _OldNuberOfFlipsX nie aktualisiert wird.</text>
 </svg>
-
