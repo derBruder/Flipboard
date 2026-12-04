@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Flipboard - Projektbewertung und Funktionsweise
 
 **Repository:** [derBruder/Flipboard](https://github.com/derBruder/Flipboard)  
